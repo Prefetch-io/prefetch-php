@@ -1,6 +1,7 @@
 {
   "name": "prefetch/sdk",
   "description": "Prefetch API client for PHP",
+  "license": "MIT",
   "type": "library",
   "homepage": "https://github.com/Prefetch-io/prefetch-php",
   "require": {
